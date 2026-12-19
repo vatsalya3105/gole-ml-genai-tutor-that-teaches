@@ -1,0 +1,22 @@
+[
+  {
+    "input": "123456",
+    "expected_pairs": ["12", "34", "56"],
+    "expected_count": 3
+  },
+  {
+    "input": "7",
+    "expected_pairs": ["07"],
+    "expected_count": 1
+  },
+  {
+    "input": "0",
+    "expected_pairs": ["00"],
+    "expected_count": 1
+  },
+  {
+    "input": "12345",
+    "expected_pairs": ["01", "23", "45"],
+    "expected_count": 3
+  }
+]
